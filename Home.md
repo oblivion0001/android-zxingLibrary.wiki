@@ -1,0 +1,2 @@
+ MediaStore.Images.Media.insertImage(getContentResolver(), mBitmap, "title", "description");
+                sendBroadcast(new Intent(Intent.ACTION_MEDIA_SCANNER_SCAN_FILE, Uri.fromFile(new File("/sdcard/Boohee/image.jpg"))));
